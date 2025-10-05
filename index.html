@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tyler Kulesa — Digital Card</title>
+    <meta
+      name="description"
+      content="Digital business card for Tyler Kulesa — Founder, Kulesa Holdings & Lead Developer at Kulesa Labs."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" role="region" aria-label="Digital business card">
+        <button
+          id="themeToggle"
+          class="theme-toggle"
+          aria-pressed="false"
+          aria-label="Toggle dark mode"
+        >
+          <span class="toggle-icon">🌓</span>
+          <span class="toggle-text">Theme</span>
+        </button>
+
+        <img
+          class="avatar"
+          src="assets/avatar-placeholder.png"
+          alt="Portrait placeholder"
+        />
+
+        <h1 class="name">Tyler Kulesa</h1>
+        <p class="role">Founder,CEO <strong>Kulesa Holdings</strong></p>
+        <p class="role subtle">Lead Developer, <strong>Kulesa Labs</strong></p>
+
+        <p class="bio">
+          I spend time everyday learning and building projects that i find
+          meaningful in my everyday life.
+        </p>
+
+        <div class="links">
+          <!-- Replace the # with your real links as you set them up -->
+          <a class="btn" href="NA" target="_blank" rel="noopener">Portfolio</a>
+          <a
+            class="btn"
+            href="https://github.com/tylerkulesa"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          <a class="btn" href="NA" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn outline" href="mailto:hello@kulesaholdings.com"
+            >Email</a
+          >
+        </div>
+
+        <footer class="footer">
+          <span>© <span id="year"></span> Kulesa Holdings</span>
+        </footer>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
